@@ -1,0 +1,11 @@
+# Nothing goes into the image except what is listed here, so passwords cannot slip in.
+*
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/index.html
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!frontend/public
+!frontend/src
+!backend/pom.xml
+!backend/src

@@ -1,0 +1,14 @@
+# The public online demo on Render. The database is on Neon.
+services:
+  - type: web
+    name: tallybridge
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /favicon.svg
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: online
+      # The only secret. Render asks for it, so it is never written here.
+      - key: DEMO_DATABASE_URL
+        sync: false

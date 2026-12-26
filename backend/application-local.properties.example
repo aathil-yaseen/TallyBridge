@@ -1,0 +1,7 @@
+# Copy this file to application-local.properties and write your own passwords.
+# Never commit application-local.properties.
+spring.datasource.password=write-your-database-password-here
+
+# Passwords for the demo people, at least 12 letters. Change them here and restart the application.
+tallybridge.demo-passwords.asha=
+tallybridge.demo-passwords.bala=
